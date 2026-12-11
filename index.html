@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NATURE WORLD | Tabiat olami</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">🌿 NATURE<span>WORLD</span></a>
+
+    <nav>
+      <a href="#home" data-i18n="home">Bosh sahifa</a>
+      <a href="#explore" data-i18n="explore">Kashf etish</a>
+      <a href="#about" data-i18n="about">Biz haqimizda</a>
+    </nav>
+
+    <div class="header-actions">
+      <select id="language">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeBtn" class="theme-btn">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="tag" data-i18n="tag">TABiatni kashf eting</span>
+        <h1 data-i18n="heroTitle">Tabiat — bizning<br><span>eng katta boyligimiz</span></h1>
+        <p data-i18n="heroText">
+          O‘simliklar, hayvonlar, o‘rmonlar va Yer sayyorasining
+          ajoyib tabiati bilan tanishing.
+        </p>
+        <a href="#explore" class="main-btn" data-i18n="discover">Kashf etishni boshlash →</a>
+      </div>
+      <div class="hero-image">
+        <div class="floating-card">🌱 <span data-i18n="life">Hayot manbai</span></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>390K+</strong><span data-i18n="stat1">O‘simlik turlari</span></div>
+      <div><strong>1.5M+</strong><span data-i18n="stat2">Hayvon turlari</span></div>
+      <div><strong>31%</strong><span data-i18n="stat3">Yer yuzidagi o‘rmonlar</span></div>
+      <div><strong>100%</strong><span data-i18n="stat4">Bizning umumiy uyimiz</span></div>
+    </section>
+
+    <section class="explore section" id="explore">
+      <div class="section-heading">
+        <span class="tag" data-i18n="tag2">Tabiat ensiklopediyasi</span>
+        <h2 data-i18n="exploreTitle">Tabiat olamini o‘rganing</h2>
+        <p data-i18n="exploreText">O‘zingizga qiziq bo‘lgan bo‘limni tanlang.</p>
+      </div>
+
+      <div class="search-box">
+        <span>🔍</span>
+        <input id="search" type="text" placeholder="Qidirish...">
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-category="all" data-i18n="all">Barchasi</button>
+        <button class="filter" data-category="plants" data-i18n="plants">O‘simliklar</button>
+        <button class="filter" data-category="animals" data-i18n="animals">Hayvonlar</button>
+        <button class="filter" data-category="forests" data-i18n="forests">O‘rmonlar</button>
+        <button class="filter" data-category="nature" data-i18n="nature">Tabiat</button>
+      </div>
+
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-image"></div>
+      <div class="about-content">
+        <span class="tag" data-i18n="aboutTag">Bizning maqsadimiz</span>
+        <h2 data-i18n="aboutTitle">Tabiatni bilish — uni asrashning boshlanishi</h2>
+        <p data-i18n="aboutText">
+          NATURE WORLD — Yer sayyorasidagi tirik mavjudotlar,
+          o‘simliklar va tabiiy hududlar haqida bilim beruvchi
+          interaktiv ma’lumot platformasi.
+        </p>
+        <a href="#explore" class="main-btn" data-i18n="learnMore">Ko‘proq o‘rganish →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">🌿 NATURE<span>WORLD</span></a>
+    <p data-i18n="footer">Tabiatni seving va uni asrang.</p>
+    <small>© 2026 NATURE WORLD</small>
+  </footer>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
